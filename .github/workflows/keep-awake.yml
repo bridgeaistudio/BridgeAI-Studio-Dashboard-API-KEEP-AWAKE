@@ -11,4 +11,4 @@ jobs:
     steps:
       - name: Ping BridgeAI Studio API Health Route
         run: |
-          curl -f -s --max-time 60 https://bridgeai-studio-dashboard.onrender.com/api/health
+          curl -f -s --max-time 60 https://bridgeai-studio-dashboard-api.onrender.com/api/health
